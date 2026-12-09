@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lecture slides · SDSC5001</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./assets/slides/manifest.js"></script>
+  <script defer src="./viewer.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">∑</span> SDSC5001</a>
+      <nav aria-label="Main navigation">
+        <a href="./#review">Review</a>
+        <a href="./#lectures" aria-current="page">Lectures</a>
+        <a href="./#assignments">Assignments</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap viewer">
+    <a class="back" href="./#lectures">← All lectures</a>
+    <h1 id="deck-title">Lecture slides</h1>
+    <div class="viewer-bar">
+      <label>Lecture
+        <select id="topic">
+          <option value="1">01 · Probability &amp; Statistics</option>
+          <option value="2">02 · Data Exploration</option>
+          <option value="3">03 · Statistical Machine Learning</option>
+          <option value="4">04 · Linear Regression</option>
+          <option value="5">05 · Model Selection &amp; Regularization</option>
+          <option value="6">06 · Classification</option>
+          <option value="7">07 · Moving Beyond Linearity</option>
+          <option value="8">08 · Trees &amp; Ensembles</option>
+          <option value="9">09 · Support Vector Machines</option>
+        </select>
+      </label>
+      <div class="file-actions">
+        <a id="pdf-link" class="button" href="./assets/slides/topic-1.pdf">Open deck PDF ↗</a>
+        <a id="ppt-link" class="button" href="./assets/slides/topic-1.pptx" download>Download PPTX ↓</a>
+      </div>
+    </div>
+    <div class="viewer-controls">
+      <button id="previous" type="button">← Previous</button>
+      <form id="jump">
+        <label for="page">Slide</label>
+        <input id="page" type="number" inputmode="numeric" min="1" max="39" value="1" required>
+        <button type="submit">Go</button>
+        <p id="page-status" class="page-status" aria-live="polite"></p>
+      </form>
+      <button id="next" type="button">Next →</button>
+    </div>
+    <div class="stage">
+      <a id="frame-link" href="./assets/slides/topic-1/1.webp" target="_blank" rel="noopener">
+        <img id="slide" src="./assets/slides/topic-1/1.webp" alt="Topic 1, slide 1">
+      </a>
+      <p id="slide-error" hidden>Preview unavailable. Use Open deck PDF to read the slides.</p>
+    </div>
+    <noscript><p>Open a deck PDF from the link above or download any original PowerPoint from the lecture list.</p></noscript>
+  </main>
+</body>
+</html>

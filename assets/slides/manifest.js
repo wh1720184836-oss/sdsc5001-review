@@ -1,0 +1,1 @@
+window.sdsc5001SlideCounts = [{"topic":1,"slides":39},{"topic":2,"slides":30},{"topic":3,"slides":34},{"topic":4,"slides":43},{"topic":5,"slides":36},{"topic":6,"slides":47},{"topic":7,"slides":26},{"topic":8,"slides":41},{"topic":9,"slides":50}];
