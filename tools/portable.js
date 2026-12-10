@@ -51,5 +51,5 @@
     const figure = document.querySelector(".project-card img");
     figure.src = new URL(figure.getAttribute("src"), publicRoot);
   };
-  probe.src = "./assets/slides/topic-1/1.webp";
+  probe.src = "../Lecture/topic-1/1.webp";
 })();
