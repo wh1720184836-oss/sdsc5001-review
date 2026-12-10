@@ -7,7 +7,7 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parents[3]
 COURSE = "DSC5001_2026A"
-REVIEW = f"{COURSE}/SDSC5001_中英对照复习讲解.html"
+STANDALONE = f"{COURSE}/DSC5001 Statistical Machine Learning I.html"
 
 
 def build():
@@ -29,9 +29,7 @@ def build():
             file.write_text(contents.replace("../Lecture/", "./assets/slides/") + "\n", encoding="utf-8")
             stage(path, git("hash-object", "-w", str(file)))
 
-        review = git("rev-parse", f"main:{REVIEW}")
-        stage(REVIEW, review)
-        stage("study/quick-review.html", review)
+        stage(STANDALONE, git("rev-parse", f"main:{STANDALONE}"))
         empty = scratch / "empty"
         empty.touch()
         stage(".nojekyll", git("hash-object", "-w", str(empty)))
