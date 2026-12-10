@@ -33,7 +33,7 @@
     const topicLabel = select.selectedOptions[0].textContent.trim();
     title.textContent = topicLabel;
     document.title = topicLabel + " · SDSC5001";
-    const topicPath = "./assets/slides/topic-" + deck;
+    const topicPath = "../Lecture/topic-" + deck;
     const slidePath = topicPath + "/" + page + ".webp";
     slideError.hidden = true;
     slide.alt = topicLabel + ", slide " + page + ". Select to open full size.";
