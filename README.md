@@ -6,27 +6,27 @@ Review collection for MSc Data Science. It covers Topics 1–9 and includes lect
 
 ## DSC5001_2026A
 
-[Lecture](DSC5001_2026A/Lecture) · [Standalone review HTML on GitHub](DSC5001_2026A/SDSC5001_%E4%B8%AD%E8%8B%B1%E5%AF%B9%E7%85%A7%E5%A4%8D%E4%B9%A0%E8%AE%B2%E8%A7%A3.html) · [Other course resources](DSC5001_2026A/Resources)
+[Lecture](DSC5001_2026A/Lecture) · [Standalone review HTML on GitHub](DSC5001_2026A/DSC5001%20Statistical%20Machine%20Learning%20I.html) · [Other course resources](DSC5001_2026A/Resources)
 
 ## Download and use
 
 | What you need | How to open it |
 | --- | --- |
-| One HTML file | Open the standalone review HTML on GitHub and select **Download raw file**. Double-click the downloaded `.html` to open the bilingual Topics 1–9 notes and interactive checks offline. |
-| All materials | Download and extract the ZIP. Open `DSC5001_2026A/Resources/index.html` to browse the complete collection locally. |
+| One HTML file | Open the standalone review HTML on GitHub and select **Download raw file**. Double-click `DSC5001 Statistical Machine Learning I.html` to open the main course hub. The Topics 1–9 notes and formula sheet work offline. The other resources use the published site when you have only the single HTML file. |
+| All materials | Download and extract the ZIP. Open `DSC5001_2026A/DSC5001 Statistical Machine Learning I.html` to browse the complete collection locally. |
 | A link for your website | Link to the [GitHub Pages home page](https://wh1720184836-oss.github.io/sdsc5001-review/). |
 
 ## Review and practice
 
 | Resource | Contents |
 | --- | --- |
-| [Topics 1–9 review notes](DSC5001_2026A/SDSC5001_%E4%B8%AD%E8%8B%B1%E5%AF%B9%E7%85%A7%E5%A4%8D%E4%B9%A0%E8%AE%B2%E8%A7%A3.html) | Chinese explanations and interactive checks |
+| [Topics 1–9 review notes](DSC5001_2026A/Resources/study/quick-review.html) | Chinese explanations and interactive checks |
 | [Course practice bank](DSC5001_2026A/Resources/study/practice-bank.html) | English practice questions and worked answers |
 | [Mock exam bank](DSC5001_2026A/Resources/study/mock-exam.html) | Exam-style questions, answers and explanations |
 | [Current formula sheet](DSC5001_2026A/Resources/assets/reference/cheatsheet.pdf) | Two-page English A4 landscape reference |
 | [Sketch practice](DSC5001_2026A/Resources/assets/reference/sketch-practice.pdf) | Worked diagrams and how to draw them |
 | [Course summary and final exam](DSC5001_2026A/Resources/assets/reference/course-summary.pptx) | Original summary presentation |
-| [Earlier review sheets](archive.html) | PDF archive |
+| [Earlier review sheets](DSC5001_2026A/Resources/archive.html) | PDF archive |
 
 ## Lectures
 
@@ -69,11 +69,11 @@ Each deck has an online slide reader, a full PDF, and the original PowerPoint fi
 ```text
 DSC5001_2026A/
 ├── Lecture/                         PowerPoint, PDF and slide previews
-├── SDSC5001_中英对照复习讲解.html   Downloadable notes and quizzes
+├── DSC5001 Statistical Machine Learning I.html   Downloadable review hub
 └── Resources/                       Practice banks, labs, assignments, formula sheet and project
 README.md
 ```
 
-The standalone review file also supplies the notes shown by the resource hub. After editing it or the hub template, run `python DSC5001_2026A/Resources/tools/build_site.py`. GitHub Pages uses the `website` branch to preserve the existing public URLs.
+The downloadable HTML and online hub are generated from the same template. After editing the template or the review notes, run `python DSC5001_2026A/Resources/tools/build_site.py`. GitHub Pages uses the `website` branch to preserve the existing public URLs.
 
 Lecture materials, assignment solutions, and the interactive labs are course resources. The rent project is credited to Team 100019, with the dataset credited separately on the project page. Scatter Explorer uses a bundled copy of D3 v7.9.0. [D3 license](DSC5001_2026A/Resources/assets/vendor/d3-LICENSE.txt)

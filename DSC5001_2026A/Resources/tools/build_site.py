@@ -1,4 +1,4 @@
-"""Build the standalone index and the PDF archive page with Python's standard library."""
+"""Build the review hub, its downloadable HTML, and the PDF archive."""
 from base64 import b64encode
 from html import escape
 from pathlib import Path
@@ -8,6 +8,7 @@ import re
 
 SITE = Path(__file__).resolve().parents[1]
 REFERENCE = SITE / "assets" / "reference"
+STANDALONE = "DSC5001 Statistical Machine Learning I.html"
 
 
 def encoded(value):
@@ -18,11 +19,12 @@ def build_home():
     template = (SITE / "tools" / "home.template.html").read_text(encoding="utf-8")
     styles = (SITE / "styles.css").read_text(encoding="utf-8")
     portable = (SITE / "tools" / "portable.js").read_text(encoding="utf-8")
-    review = (SITE.parent / "SDSC5001_中英对照复习讲解.html").read_text(encoding="utf-8")
+    review = (SITE / "study" / "quick-review.html").read_text(encoding="utf-8")
     review = re.sub(r'<a href="[^"]+"[^>]*>← SDSC5001 review hub</a>', "", review)
     notes = encoded(review.encode())
     sheet = encoded((REFERENCE / "cheatsheet.pdf").read_bytes())
     cover = encoded((REFERENCE / "cheatsheet-1.webp").read_bytes())
+    project = encoded((SITE / "assets" / "project" / "adjusted-rent.webp").read_bytes())
     offline = f'''
   <dialog class="notes-dialog" id="notes-dialog" aria-labelledby="notes-title">
     <header><span id="notes-title">Topics 1–9 review</span>
@@ -35,8 +37,15 @@ def build_home():
   <script>{portable}</script>'''
     home = template.replace('<link rel="stylesheet" href="./styles.css">', "<style>\n" + styles + "</style>")
     home = home.replace('src="./assets/reference/cheatsheet-1.webp"', 'src="data:image/webp;base64,' + cover + '"')
-    home = home.replace("<!-- PORTABLE_REVIEW -->", offline.strip())
-    (SITE / "index.html").write_text(home, encoding="utf-8")
+    home = home.replace('src="./assets/project/adjusted-rent.webp"', 'src="data:image/webp;base64,' + project + '"')
+    (SITE / "index.html").write_text(home.replace("<!-- PORTABLE_REVIEW -->", offline.strip()), encoding="utf-8")
+
+    standalone = home.replace('<body>', '<body data-standalone>')
+    standalone = standalone.replace('href="./', 'href="./Resources/')
+    standalone = standalone.replace('href="../Lecture/', 'href="./Lecture/')
+    (SITE.parent / STANDALONE).write_text(
+        standalone.replace("<!-- PORTABLE_REVIEW -->", offline.strip()), encoding="utf-8"
+    )
 
 
 def build_archive():

@@ -1,6 +1,8 @@
 (() => {
   "use strict";
-  if (location.protocol !== "file:") return;
+  const localFile = location.protocol === "file:";
+  const standalone = document.body.hasAttribute("data-standalone");
+  if (!localFile && !standalone) return;
 
   const dialog = document.querySelector("#notes-dialog");
   const notesFrame = document.querySelector("#offline-notes");
@@ -40,16 +42,25 @@
     });
   }
 
-  // A full repository download has the slide files beside index.html.
-  // A stand-alone copy uses public URLs for those additional files.
+  function usePublishedResources() {
+    for (const link of document.querySelectorAll('a[href^="./"], a[href^="../Lecture/"]')) {
+      const path = link.getAttribute("href")
+        .replace(/^\.\/(?:Resources\/)?/, "")
+        .replace(/^(?:\.\.\/)?Lecture\//, "assets/slides/");
+      link.href = new URL(path, publicRoot);
+    }
+  }
+
+  if (!localFile) {
+    usePublishedResources();
+    return;
+  }
+
+  // Use local resources when the HTML is opened from the full repository.
   const probe = new Image();
   probe.onerror = () => {
     note.hidden = false;
-    for (const link of document.querySelectorAll('a[href^="./"]')) {
-      link.href = new URL(link.getAttribute("href"), publicRoot);
-    }
-    const figure = document.querySelector(".project-card img");
-    figure.src = new URL(figure.getAttribute("src"), publicRoot);
+    usePublishedResources();
   };
-  probe.src = "../Lecture/topic-1/1.webp";
+  probe.src = standalone ? "./Lecture/topic-1/1.webp" : "../Lecture/topic-1/1.webp";
 })();
