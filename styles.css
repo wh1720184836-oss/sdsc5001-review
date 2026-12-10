@@ -54,6 +54,8 @@ h1 { margin-bottom: 17px; font-size: clamp(2.35rem, 4.7vw, 4.4rem); font-weight:
 .sheet-caption { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 13px 17px; font-size: .9rem; font-weight: 650; }
 .sheet-caption span:last-child { color: #b7cee9; }
 .sheet-preview:hover .sheet-caption { background: #304b79; }
+.hero-downloads { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 14px; font-size: .9rem; }
+.hero-downloads a { color: #d2e3fc; }
 
 .main-content { display: grid; gap: 60px; padding-block: 46px 68px; }
 .section-head { margin-bottom: 19px; }
@@ -84,6 +86,25 @@ h2 { margin-bottom: 3px; font-size: clamp(1.5rem, 3vw, 2rem); letter-spacing: -.
 .assignment-list article { display: grid; grid-template-columns: 1fr 172px 176px; align-items: center; gap: 10px; padding: 16px 5px; }
 .assignment-list article + article { border-top: 1px solid var(--line); }
 .assignment-list h3 { margin: 0; font-size: 1rem; }
+.resource-note { margin: 12px 0 0; font-size: .92rem; color: var(--muted); }
+.project-card { display: grid; grid-template-columns: 1fr minmax(240px, 44%); gap: 22px; align-items: center; padding: 20px; border: 1px solid var(--line); border-radius: 12px; background: white; }
+.project-card h3 { margin-bottom: 6px; font-size: 1.28rem; }
+.project-card p { color: var(--muted); }
+.project-card img, .project-figure img { display: block; width: 100%; height: auto; }
+.small-button { padding: 7px 12px; color: var(--blue); background: white; border-color: var(--line); }
+.small-button:hover { background: var(--tint); }
+.document-page { max-width: 920px; padding-block: 34px 60px; }
+.document-page h1 { font-size: clamp(1.85rem, 4vw, 3.1rem); margin: 13px 0 20px; }
+.document-page h2 { margin-block: 26px 10px; }
+.project-figure { margin: 24px 0; padding: 14px; background: white; border: 1px solid var(--line); border-radius: 10px; }
+.project-figure figcaption { margin: 12px 3px 0; font-size: .92rem; color: var(--muted); }
+.documents { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; list-style: none; padding: 0; }
+.documents a { display: block; padding: 12px 14px; height: 100%; border: 1px solid var(--line); border-radius: 8px; color: var(--blue); background: white; }
+.notes-dialog { width: min(1250px, calc(100% - 28px)); height: min(940px, calc(100% - 28px)); padding: 0; border: 1px solid var(--line); border-radius: 12px; color: var(--ink); }
+.notes-dialog::backdrop { background: #0f1e3ccc; }
+.notes-dialog[open] { display: flex; flex-direction: column; }
+.notes-dialog header { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 9px 12px; background: var(--white); border-bottom: 1px solid var(--line); font-weight: 700; }
+.notes-dialog iframe { flex: 1; width: 100%; border: 0; min-height: 0; }
 .site-footer { border-top: 1px solid var(--line); color: var(--muted); background: white; }
 .site-footer .wrap { display: flex; justify-content: space-between; padding-block: 18px; gap: 12px; font-size: .89rem; }
 
@@ -125,5 +146,8 @@ h2 { margin-bottom: 3px; font-size: clamp(1.5rem, 3vw, 2rem); letter-spacing: -.
   .assignment-list article { grid-template-columns: 1fr 1fr; gap: 3px 10px; }
   .assignment-list h3 { grid-column: 1 / -1; }
   .stage { padding: 5px; }
+  .site-header .header-inner { flex-wrap: wrap; padding-block: 7px; column-gap: 10px; row-gap: 5px; }
+  .site-header nav { gap: 10px; flex-wrap: wrap; }
+  .project-card, .documents { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

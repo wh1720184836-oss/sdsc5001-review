@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What Determines Apartment Rents? · SDSC5001</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">∑</span> SDSC5001</a>
+    <a class="back" href="./index.html#project">← Review hub</a>
+  </div></header>
+  <main class="wrap document-page">
+    <h1>What Determines Apartment Rents?</h1>
+    <p><strong>Group project · Team 100019</strong></p>
+    <p>The team studied monthly asking rents from 99,342 cleaned US apartment listings. We used property-group splits and five-fold grouped cross-validation to compare models and tune complexity.</p>
+    <div class="file-actions">
+      <a class="button small-button" href="./assets/project/report-and-appendix.pdf">Report and appendix ↗</a>
+      <a class="button small-button" href="./assets/project/proposal.pdf">Project proposal ↗</a>
+    </div>
+    <h2>Nonlinear effects of floor area</h2>
+    <p>The GAM used a natural cubic spline for floor area, with controls for city, rooms and amenities. On the dollar-scale holdout, the GAM's RMSE was $576.31, compared with $577.24 for the linear-area model with the same controls. In the standardized comparison from 600 to 1,200 square feet, predicted total rent rose by about $292 and predicted rent per square foot declined by 38.9%.</p>
+    <figure class="project-figure">
+      <img src="./assets/project/adjusted-rent.webp" alt="Adjusted monthly rent rises with area, while standardized rent per square foot generally falls. GAM estimates are compared with a matched linear model.">
+      <figcaption>Adjusted area effect and predicted unit rent. Shading shows 95% pointwise intervals from property-group bootstrap resampling.</figcaption>
+    </figure>
+    <h2>Analysis files</h2>
+    <ul class="documents">
+      <li><a href="./assets/project/gam-analysis.pdf">GAM analysis summary (PDF)</a></li>
+      <li><a href="./assets/project/gam_analysis.py" download>GAM model and validation code (Python)</a></li>
+      <li><a href="./assets/project/prepare_data.py" download>Data preparation code (Python)</a></li>
+      <li><a href="./assets/project/cv-summary.csv" download>Cross-validation results (CSV)</a></li>
+      <li><a href="./assets/project/holdout-metrics.csv" download>Holdout metrics (CSV)</a></li>
+      <li><a href="./assets/project/README.md">Data source and reproduction instructions</a></li>
+    </ul>
+    <p>Data source <a href="https://doi.org/10.24432/C5X623">Apartment for Rent Classified, UCI Machine Learning Repository</a>.</p>
+  </main>
+</body>
+</html>
