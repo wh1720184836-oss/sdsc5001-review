@@ -56,9 +56,11 @@ Each deck has an online slide reader, a full PDF, and the original PowerPoint fi
 
 | Assignment | Questions | Official solution |
 | --- | --- | --- |
-| 1 | [PDF](DSC5001_2026A/Resources/assets/assignments/assignment-1.pdf) | [PDF](DSC5001_2026A/Resources/assets/assignments/solution-1.pdf) |
-| 2 | [PDF](DSC5001_2026A/Resources/assets/assignments/assignment-2.pdf) | [PDF](DSC5001_2026A/Resources/assets/assignments/solution-2.pdf) |
-| 3 | [PDF](DSC5001_2026A/Resources/assets/assignments/assignment-3.pdf) | [PDF](DSC5001_2026A/Resources/assets/assignments/solution-3.pdf) |
+| 1 | [PDF](DSC5001_2026A/Resources/assets/assignments/assignment-1.pdf) · [Original Word](DSC5001_2026A/Resources/assets/assignments/assignment-1.docx) | [PDF](DSC5001_2026A/Resources/assets/assignments/solution-1.pdf) |
+| 2 | [PDF](DSC5001_2026A/Resources/assets/assignments/assignment-2.pdf) · [Original Word](DSC5001_2026A/Resources/assets/assignments/assignment-2.docx) | [PDF](DSC5001_2026A/Resources/assets/assignments/solution-2.pdf) |
+| 3 | [PDF](DSC5001_2026A/Resources/assets/assignments/assignment-3.pdf) · [Original Word](DSC5001_2026A/Resources/assets/assignments/assignment-3.docx) | [PDF](DSC5001_2026A/Resources/assets/assignments/solution-3.pdf) |
+
+Auto dataset for Assignments 1 and 2 · [CSV](DSC5001_2026A/Resources/assets/assignments/Auto.csv) · [DATA](DSC5001_2026A/Resources/assets/assignments/Auto.data)
 
 ## Group project
 

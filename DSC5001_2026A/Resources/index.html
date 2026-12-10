@@ -92,9 +92,12 @@ h2 { margin-bottom: 3px; font-size: clamp(1.5rem, 3vw, 2rem); letter-spacing: -.
 .topic footer a, .assignment-list a { font-size: .93rem; color: var(--blue); font-weight: 650; text-decoration: none; }
 .topic footer a:last-child { color: var(--muted); }
 .assignment-list { display: grid; border-block: 1px solid var(--line); }
-.assignment-list article { display: grid; grid-template-columns: 1fr 172px 176px; align-items: center; gap: 10px; padding: 16px 5px; }
+.assignment-list article { display: grid; grid-template-columns: 1fr 200px 176px; align-items: center; gap: 10px; padding: 16px 5px; }
 .assignment-list article + article { border-top: 1px solid var(--line); }
 .assignment-list h3 { margin: 0; font-size: 1rem; }
+.assignment-files { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.assignment-data { display: flex; flex-wrap: wrap; gap: 6px 14px; color: var(--muted); font-size: .9rem; }
+.assignment-data a { color: var(--blue); }
 .resource-note { margin: 12px 0 0; font-size: .92rem; color: var(--muted); }
 .project-card { display: grid; grid-template-columns: 1fr minmax(240px, 44%); gap: 22px; align-items: center; padding: 20px; border: 1px solid var(--line); border-radius: 12px; background: white; }
 .project-card h3 { margin-bottom: 6px; font-size: 1.28rem; }
@@ -310,10 +313,23 @@ h2 { margin-bottom: 3px; font-size: clamp(1.5rem, 3vw, 2rem); letter-spacing: -.
           <h2 id="assignment-title">Assignments and solutions</h2>
         </div>
         <div class="assignment-list">
-          <article><h3>Assignment 1</h3><a href="./assets/assignments/assignment-1.pdf">Questions <span aria-hidden="true">↗</span></a><a href="./assets/assignments/solution-1.pdf">Official solution <span aria-hidden="true">↗</span></a></article>
-          <article><h3>Assignment 2</h3><a href="./assets/assignments/assignment-2.pdf">Questions <span aria-hidden="true">↗</span></a><a href="./assets/assignments/solution-2.pdf">Official solution <span aria-hidden="true">↗</span></a></article>
-          <article><h3>Assignment 3</h3><a href="./assets/assignments/assignment-3.pdf">Questions <span aria-hidden="true">↗</span></a><a href="./assets/assignments/solution-3.pdf">Official solution <span aria-hidden="true">↗</span></a></article>
+          <article>
+            <h3>Assignment 1</h3>
+            <div class="assignment-files"><a href="./assets/assignments/assignment-1.pdf">Questions (PDF)</a><a href="./assets/assignments/assignment-1.docx" download aria-label="Download Assignment 1 questions as Word">Word ↓</a></div>
+            <a href="./assets/assignments/solution-1.pdf">Official solution <span aria-hidden="true">↗</span></a>
+          </article>
+          <article>
+            <h3>Assignment 2</h3>
+            <div class="assignment-files"><a href="./assets/assignments/assignment-2.pdf">Questions (PDF)</a><a href="./assets/assignments/assignment-2.docx" download aria-label="Download Assignment 2 questions as Word">Word ↓</a></div>
+            <a href="./assets/assignments/solution-2.pdf">Official solution <span aria-hidden="true">↗</span></a>
+          </article>
+          <article>
+            <h3>Assignment 3</h3>
+            <div class="assignment-files"><a href="./assets/assignments/assignment-3.pdf">Questions (PDF)</a><a href="./assets/assignments/assignment-3.docx" download aria-label="Download Assignment 3 questions as Word">Word ↓</a></div>
+            <a href="./assets/assignments/solution-3.pdf">Official solution <span aria-hidden="true">↗</span></a>
+          </article>
         </div>
+        <p class="assignment-data">Auto dataset for Assignments 1 and 2 <a href="./assets/assignments/Auto.csv" download>CSV ↓</a> <a href="./assets/assignments/Auto.data" download>DATA ↓</a></p>
       </section>
       <section id="project" aria-labelledby="project-title">
         <div class="section-head">
